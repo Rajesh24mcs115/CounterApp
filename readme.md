@@ -1,3 +1,3 @@
-## My Counter App
+# My Counter App
 
-# A simple counter app to count instances
+## A simple counter app to count instances
